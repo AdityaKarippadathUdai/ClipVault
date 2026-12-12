@@ -67,6 +67,14 @@ The app is designed to work locally. Snippets, folders, clipboard entries, and p
 
 TypeScript, JavaScript, Python, Shell, SQL, Dockerfile, JSON, YAML, HTML, CSS, Java, C++, Go, Rust, and Markdown.
 
+## How it works
+
+<div align="center">
+  <img src="assets/clipvault-workflow.svg" alt="Workflow diagram: create a snippet, edit and organize it, find it, then copy or reuse it from clipboard history" width="900" />
+</div>
+
+Create a snippet or turn a clipboard entry into one, add the language and organization details, then search and copy it when it is useful again. The diagram is an illustrative workflow, not an app recording.
+
 ## Keyboard shortcuts
 
 | Shortcut | Action |
@@ -164,9 +172,19 @@ ClipVault/
 │   ├── store/          # Zustand state
 │   └── types/          # Shared application types
 ├── assets/
-│   └── clipvault-live-demo.svg
+│   ├── clipvault-live-demo.svg
+│   ├── clipvault-architecture.svg
+│   └── clipvault-workflow.svg
 └── scripts/            # Build helpers
 ```
+
+## Architecture
+
+<div align="center">
+  <img src="assets/clipvault-architecture.svg" alt="Architecture diagram showing the React renderer, Zustand local state, isolated preload bridge, Electron main process, and SQLite database" width="900" />
+</div>
+
+The renderer runs the React interface and persists its Zustand state locally. Electron exposes selected main-process operations through an isolated preload bridge; those IPC handlers can use the local SQLite database. The SVG is a high-level view of these boundaries, not a network or runtime monitor.
 
 ## Tech stack
 
