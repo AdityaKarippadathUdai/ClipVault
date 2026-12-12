@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" fill="none" role="img" aria-labelledby="title description">
+  <title id="title">ClipVault animated product preview</title>
+  <desc id="description">An illustration of a code snippet workspace with folders, a TypeScript editor, a local-save indicator, and an animated copy confirmation.</desc>
+  <defs>
+    <linearGradient id="background" x1="30" y1="0" x2="930" y2="560" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#101A32"/>
+      <stop offset="1" stop-color="#080D1A"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#4F8CFF"/>
+      <stop offset="1" stop-color="#42D5D0"/>
+    </linearGradient>
+    <linearGradient id="toast" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#163A43"/>
+      <stop offset="1" stop-color="#102B38"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#020617" flood-opacity=".45"/>
+    </filter>
+    <clipPath id="window">
+      <rect x="34" y="34" width="892" height="492" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <rect width="960" height="560" rx="28" fill="#060A13"/>
+  <rect x="18" y="18" width="924" height="524" rx="24" fill="url(#background)" stroke="#293753" stroke-width="2" filter="url(#shadow)"/>
+  <g clip-path="url(#window)">
+    <rect x="34" y="34" width="892" height="492" fill="#0C1323"/>
+    <rect x="34" y="34" width="892" height="54" fill="#121B2D"/>
+    <path d="M34 87.5H926" stroke="#28354D"/>
+
+    <circle cx="58" cy="61" r="6" fill="#F36D75"/>
+    <circle cx="78" cy="61" r="6" fill="#E9B85C"/>
+    <circle cx="98" cy="61" r="6" fill="#52C993"/>
+    <rect x="127" y="47" width="25" height="26" rx="7" fill="url(#accent)"/>
+    <path d="m136 55-4 5 4 5m7-10 4 5-4 5" stroke="white" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="164" y="64" fill="#E7EDF8" font-family="Inter,Segoe UI,sans-serif" font-size="15" font-weight="700">ClipVault</text>
+    <rect x="237" y="49" width="65" height="23" rx="7" fill="#172944" stroke="#2B466D"/>
+    <text x="249" y="64.5" fill="#8CB8FF" font-family="Inter,Segoe UI,sans-serif" font-size="10" font-weight="700" letter-spacing=".8">DESKTOP</text>
+    <rect x="356" y="46" width="258" height="29" rx="8" fill="#0C1424" stroke="#29364D"/>
+    <circle cx="374" cy="60.5" r="5" stroke="#7C8BA7" stroke-width="1.5"/>
+    <path d="m378 64.5 4 4" stroke="#7C8BA7" stroke-width="1.5" stroke-linecap="round"/>
+    <text x="390" y="64.5" fill="#64738F" font-family="Inter,Segoe UI,sans-serif" font-size="11">Search your snippets...</text>
+    <rect x="790" y="47" width="112" height="28" rx="8" fill="#236BE8"/>
+    <path d="M806 61h10m-5-5v10" stroke="white" stroke-width="1.7" stroke-linecap="round"/>
+    <text x="823" y="65" fill="white" font-family="Inter,Segoe UI,sans-serif" font-size="11" font-weight="600">New Snippet</text>
+
+    <rect x="34" y="88" width="198" height="438" fill="#10192A"/>
+    <path d="M232 88v438" stroke="#28354D"/>
+    <text x="54" y="116" fill="#71809B" font-family="Inter,Segoe UI,sans-serif" font-size="10" font-weight="700" letter-spacing="1.2">NAVIGATION</text>
+    <rect x="46" y="130" width="174" height="33" rx="8" fill="#1C3154"/>
+    <rect x="46" y="130" width="3" height="33" rx="1.5" fill="#5494FF"/>
+    <path d="M62 141h12v11H62zM64 138h8" stroke="#80AEFF" stroke-width="1.5" stroke-linejoin="round"/>
+    <text x="83" y="151" fill="#DCE8FF" font-family="Inter,Segoe UI,sans-serif" font-size="12" font-weight="600">Workspace</text>
+    <text x="195" y="151" fill="#8191AD" font-family="Inter,Segoe UI,sans-serif" font-size="10">12</text>
+    <path d="M62 178h12m-6-5v12" stroke="#8594AD" stroke-width="1.5" stroke-linecap="round"/>
+    <text x="83" y="182" fill="#AAB6CA" font-family="Inter,Segoe UI,sans-serif" font-size="12">Favorites</text>
+    <path d="M62 207a6 6 0 1 1 6 6h-6v-6Zm6-9v5m0 8v1" stroke="#8594AD" stroke-width="1.4" stroke-linecap="round"/>
+    <text x="83" y="211" fill="#AAB6CA" font-family="Inter,Segoe UI,sans-serif" font-size="12">Recent</text>
+    <path d="M62 233h12v14H62zM65 237h6m-6 3h6m-6 3h4" stroke="#8594AD" stroke-width="1.4" stroke-linejoin="round"/>
+    <text x="83" y="244" fill="#AAB6CA" font-family="Inter,Segoe UI,sans-serif" font-size="12">Clipboard History</text>
+    <path d="M52 265h154" stroke="#26344C"/>
+    <text x="54" y="290" fill="#8191AD" font-family="Inter,Segoe UI,sans-serif" font-size="10" font-weight="700" letter-spacing="1">FOLDERS</text>
+    <path d="m61 308 4 4 4-4m-4 4v9" stroke="#6D88B8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M76 308h12l3 3h13v13H76z" fill="#253C5D" stroke="#5279AE" stroke-width="1.2" stroke-linejoin="round"/>
+    <text x="112" y="320" fill="#CED8E9" font-family="Inter,Segoe UI,sans-serif" font-size="11">TypeScript</text>
+    <path d="M84 329v14" stroke="#34445F"/>
+    <path d="M84 341h6" stroke="#34445F"/>
+    <path d="M96 334h10l3 3h11v11H96z" fill="#1B2F4D" stroke="#426494" stroke-width="1.1" stroke-linejoin="round"/>
+    <text x="127" y="345" fill="#AAB6CA" font-family="Inter,Segoe UI,sans-serif" font-size="10">Utilities</text>
+    <path d="M84 356v14" stroke="#34445F"/>
+    <path d="M84 368h6" stroke="#34445F"/>
+    <path d="M96 361h10l3 3h11v11H96z" fill="#1B2F4D" stroke="#426494" stroke-width="1.1" stroke-linejoin="round"/>
+    <text x="127" y="372" fill="#AAB6CA" font-family="Inter,Segoe UI,sans-serif" font-size="10">React</text>
+    <rect x="51" y="466" width="165" height="39" rx="9" fill="#121F34" stroke="#23334D"/>
+    <circle cx="67" cy="485" r="4" fill="#42D5A2">
+      <animate attributeName="opacity" values="1;.35;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="79" y="488" fill="#B8C6DA" font-family="Inter,Segoe UI,sans-serif" font-size="10">Saved on this device</text>
+
+    <rect x="232" y="88" width="352" height="438" fill="#0D1525"/>
+    <path d="M584 88v438" stroke="#28354D"/>
+    <text x="255" y="119" fill="#EEF3FC" font-family="Inter,Segoe UI,sans-serif" font-size="16" font-weight="700">Workspace</text>
+    <text x="255" y="139" fill="#7787A2" font-family="Inter,Segoe UI,sans-serif" font-size="10">Your saved snippets, ready when you need them.</text>
+    <rect x="254" y="154" width="309" height="36" rx="9" fill="#111C30" stroke="#2B3D59"/>
+    <circle cx="270" cy="171" r="5" stroke="#7787A2" stroke-width="1.4"/>
+    <path d="m274 175 4 4" stroke="#7787A2" stroke-width="1.4" stroke-linecap="round"/>
+    <text x="286" y="175" fill="#71809B" font-family="Inter,Segoe UI,sans-serif" font-size="10">Filter by title, code, or tag</text>
+    <rect x="254" y="204" width="309" height="108" rx="11" fill="#14223A" stroke="#4F8CFF" stroke-width="1.5"/>
+    <rect x="268" y="217" width="49" height="19" rx="5" fill="#1D3D68"/>
+    <text x="278" y="230" fill="#8AB6FF" font-family="Inter,Segoe UI,sans-serif" font-size="9" font-weight="700">TS</text>
+    <text x="268" y="258" fill="#E8EEF9" font-family="Inter,Segoe UI,sans-serif" font-size="13" font-weight="600">Fetch JSON safely</text>
+    <text x="268" y="278" fill="#8494AE" font-family="Inter,Segoe UI,sans-serif" font-size="10">Reusable request helper</text>
+    <rect x="268" y="288" width="57" height="15" rx="5" fill="#1A304E"/>
+    <text x="276" y="299" fill="#91B7ED" font-family="Inter,Segoe UI,sans-serif" font-size="8">typescript</text>
+    <rect x="331" y="288" width="43" height="15" rx="5" fill="#1A304E"/>
+    <text x="339" y="299" fill="#91B7ED" font-family="Inter,Segoe UI,sans-serif" font-size="8">fetch</text>
+    <rect x="254" y="324" width="309" height="82" rx="11" fill="#111B2C" stroke="#273650"/>
+    <rect x="268" y="337" width="49" height="19" rx="5" fill="#352C5D"/>
+    <text x="278" y="350" fill="#C5AEFF" font-family="Inter,Segoe UI,sans-serif" font-size="9" font-weight="700">JS</text>
+    <text x="268" y="377" fill="#DEE6F4" font-family="Inter,Segoe UI,sans-serif" font-size="12" font-weight="600">Debounce input</text>
+    <text x="268" y="393" fill="#8494AE" font-family="Inter,Segoe UI,sans-serif" font-size="10">Delay rapid search updates</text>
+    <rect x="254" y="418" width="309" height="82" rx="11" fill="#111B2C" stroke="#273650"/>
+    <rect x="268" y="431" width="49" height="19" rx="5" fill="#254A3C"/>
+    <text x="278" y="444" fill="#8BE0B6" font-family="Inter,Segoe UI,sans-serif" font-size="9" font-weight="700">PY</text>
+    <text x="268" y="471" fill="#DEE6F4" font-family="Inter,Segoe UI,sans-serif" font-size="12" font-weight="600">Parse a config file</text>
+    <text x="268" y="487" fill="#8494AE" font-family="Inter,Segoe UI,sans-serif" font-size="10">Quickly reuse common patterns</text>
+
+    <rect x="584" y="88" width="342" height="438" fill="#101827"/>
+    <rect x="584" y="88" width="342" height="44" fill="#131E31"/>
+    <path d="M584 131.5h342" stroke="#28354D"/>
+    <circle cx="606" cy="110" r="5" fill="#4F8CFF"/>
+    <text x="620" y="114" fill="#DDE6F4" font-family="Inter,Segoe UI,sans-serif" font-size="11" font-weight="600">Fetch JSON safely</text>
+    <rect x="842" y="98" width="66" height="24" rx="7" fill="#1D3D68"/>
+    <text x="856" y="114" fill="#8AB6FF" font-family="Inter,Segoe UI,sans-serif" font-size="9" font-weight="600">TypeScript</text>
+    <rect x="601" y="148" width="308" height="38" rx="8" fill="#111C2D" stroke="#2C3B54"/>
+    <text x="616" y="164" fill="#E5ECF8" font-family="Inter,Segoe UI,sans-serif" font-size="11" font-weight="600">Fetch JSON safely</text>
+    <text x="616" y="178" fill="#7E8DA6" font-family="Inter,Segoe UI,sans-serif" font-size="9">api helper   ·   #fetch  #typescript</text>
+    <rect x="600" y="199" width="310" height="277" rx="9" fill="#090F1B" stroke="#24314A"/>
+    <rect x="600" y="199" width="35" height="277" rx="9" fill="#0C1422"/>
+    <text x="613" y="226" fill="#50617D" font-family="SFMono-Regular,Consolas,monospace" font-size="10">1</text>
+    <text x="613" y="248" fill="#50617D" font-family="SFMono-Regular,Consolas,monospace" font-size="10">2</text>
+    <text x="613" y="270" fill="#50617D" font-family="SFMono-Regular,Consolas,monospace" font-size="10">3</text>
+    <text x="613" y="292" fill="#50617D" font-family="SFMono-Regular,Consolas,monospace" font-size="10">4</text>
+    <text x="613" y="314" fill="#50617D" font-family="SFMono-Regular,Consolas,monospace" font-size="10">5</text>
+    <text x="613" y="336" fill="#50617D" font-family="SFMono-Regular,Consolas,monospace" font-size="10">6</text>
+    <text x="613" y="358" fill="#50617D" font-family="SFMono-Regular,Consolas,monospace" font-size="10">7</text>
+    <text x="613" y="380" fill="#50617D" font-family="SFMono-Regular,Consolas,monospace" font-size="10">8</text>
+    <text x="648" y="226" fill="#C792EA" font-family="SFMono-Regular,Consolas,monospace" font-size="11">async function</text>
+    <text x="744" y="226" fill="#82AAFF" font-family="SFMono-Regular,Consolas,monospace" font-size="11">fetchJson</text>
+    <text x="798" y="226" fill="#D6DEEB" font-family="SFMono-Regular,Consolas,monospace" font-size="11">(url: string) {</text>
+    <text x="667" y="248" fill="#C792EA" font-family="SFMono-Regular,Consolas,monospace" font-size="11">const</text>
+    <text x="699" y="248" fill="#F78C6C" font-family="SFMono-Regular,Consolas,monospace" font-size="11">response</text>
+    <text x="757" y="248" fill="#D6DEEB" font-family="SFMono-Regular,Consolas,monospace" font-size="11">= await fetch(url);</text>
+    <text x="667" y="270" fill="#C792EA" font-family="SFMono-Regular,Consolas,monospace" font-size="11">if</text>
+    <text x="679" y="270" fill="#D6DEEB" font-family="SFMono-Regular,Consolas,monospace" font-size="11">(!response.ok) {</text>
+    <text x="683" y="292" fill="#C792EA" font-family="SFMono-Regular,Consolas,monospace" font-size="11">throw new</text>
+    <text x="746" y="292" fill="#FFCB6B" font-family="SFMono-Regular,Consolas,monospace" font-size="11">Error</text>
+    <text x="778" y="292" fill="#D6DEEB" font-family="SFMono-Regular,Consolas,monospace" font-size="11">(</text>
+    <text x="784" y="292" fill="#C3E88D" font-family="SFMono-Regular,Consolas,monospace" font-size="11">"Request failed"</text>
+    <text x="881" y="292" fill="#D6DEEB" font-family="SFMono-Regular,Consolas,monospace" font-size="11">);</text>
+    <text x="667" y="314" fill="#D6DEEB" font-family="SFMono-Regular,Consolas,monospace" font-size="11">}</text>
+    <text x="667" y="336" fill="#C792EA" font-family="SFMono-Regular,Consolas,monospace" font-size="11">return</text>
+    <text x="707" y="336" fill="#82AAFF" font-family="SFMono-Regular,Consolas,monospace" font-size="11">response.json();</text>
+    <text x="648" y="358" fill="#D6DEEB" font-family="SFMono-Regular,Consolas,monospace" font-size="11">}</text>
+    <text x="648" y="380" fill="#54647E" font-family="SFMono-Regular,Consolas,monospace" font-size="11">// saved locally</text>
+    <rect x="602" y="491" width="308" height="24" rx="7" fill="#111C2D"/>
+    <circle cx="615" cy="503" r="3.5" fill="#42D5A2">
+      <animate attributeName="r" values="3.5;5;3.5" dur="1.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;.5;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="625" y="507" fill="#93A2BB" font-family="Inter,Segoe UI,sans-serif" font-size="9">Local workspace</text>
+    <rect x="831" y="495" width="67" height="17" rx="5" fill="#172A43"/>
+    <text x="845" y="507" fill="#8DB6EF" font-family="Inter,Segoe UI,sans-serif" font-size="8">Monaco</text>
+
+    <g>
+      <rect x="764" y="410" width="136" height="42" rx="10" fill="url(#toast)" stroke="#2D827B"/>
+      <circle cx="782" cy="431" r="9" fill="#1B665C"/>
+      <path d="m778 431 3 3 5-6" stroke="#9CF1D3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="798" y="428" fill="#C4F3E2" font-family="Inter,Segoe UI,sans-serif" font-size="10" font-weight="700">Copied!</text>
+      <text x="798" y="441" fill="#81B9AB" font-family="Inter,Segoe UI,sans-serif" font-size="8">Ready to paste</text>
+      <animateTransform attributeName="transform" type="translate" values="0 12;0 0;0 0;0 12" keyTimes="0;.12;.8;1" dur="4.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.8;1" dur="4.8s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <path d="M738 383 735 402 741 398 746 408 750 406 745 396 753 395Z" fill="#F8FAFC" stroke="#101827" stroke-width="1.5" stroke-linejoin="round"/>
+      <animateMotion dur="4.8s" repeatCount="indefinite" path="M-104 55 C-75 38 -34 22 0 0; M0 0 0 0; M0 0 0 0; M0 0 -104 55"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.8;1" dur="4.8s" repeatCount="indefinite"/>
+    </g>
+  </g>
+</svg>
