@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" fill="none" role="img" aria-labelledby="title description">
+  <title id="title">ClipVault application architecture</title>
+  <desc id="description">A high-level diagram of the React renderer, local Zustand state, isolated Electron preload bridge, Electron main process, IPC handlers, and SQLite database.</desc>
+  <defs>
+    <linearGradient id="bg" x1="20" y1="0" x2="950" y2="520" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111C33"/>
+      <stop offset="1" stop-color="#080D19"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#3979EE"/>
+      <stop offset="1" stop-color="#32B8CC"/>
+    </linearGradient>
+    <linearGradient id="green" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#1D755F"/>
+      <stop offset="1" stop-color="#173E49"/>
+    </linearGradient>
+    <marker id="arrow-blue" markerWidth="8" markerHeight="8" refX="6.5" refY="4" orient="auto">
+      <path d="M1 1 7 4 1 7" stroke="#75A9FF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arrow-green" markerWidth="8" markerHeight="8" refX="6.5" refY="4" orient="auto">
+      <path d="M1 1 7 4 1 7" stroke="#64D6AF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#020617" flood-opacity=".35"/>
+    </filter>
+  </defs>
+
+  <rect width="960" height="520" rx="26" fill="#060A13"/>
+  <rect x="14" y="14" width="932" height="492" rx="22" fill="url(#bg)" stroke="#293753" stroke-width="2"/>
+  <text x="42" y="56" fill="#F0F5FF" font-family="Inter,Segoe UI,sans-serif" font-size="21" font-weight="700">Inside ClipVault</text>
+  <text x="42" y="78" fill="#8C9BB5" font-family="Inter,Segoe UI,sans-serif" font-size="11">A local desktop app, with a small and explicit bridge between renderer and main process.</text>
+  <rect x="791" y="37" width="124" height="24" rx="12" fill="#17283D" stroke="#2B4965"/>
+  <circle cx="807" cy="49" r="4" fill="#59D6AA"/>
+  <text x="818" y="53" fill="#A9C6D9" font-family="Inter,Segoe UI,sans-serif" font-size="9" font-weight="600">LOCAL ARCHITECTURE</text>
+
+  <rect x="42" y="112" width="250" height="218" rx="15" fill="#101A2D" stroke="#34517A" filter="url(#shadow)"/>
+  <rect x="42" y="112" width="250" height="43" rx="15" fill="#172744"/>
+  <path d="M42 140v15h250v-15" fill="#172744"/>
+  <rect x="58" y="124" width="19" height="19" rx="5" fill="url(#blue)"/>
+  <path d="m64 129-3 4.5 3 4.5m7-9 3 4.5-3 4.5" stroke="white" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="87" y="138" fill="#DCE8FA" font-family="Inter,Segoe UI,sans-serif" font-size="13" font-weight="700">Renderer</text>
+  <text x="61" y="180" fill="#9EAECA" font-family="Inter,Segoe UI,sans-serif" font-size="10" font-weight="700" letter-spacing=".7">REACT + TYPESCRIPT</text>
+  <rect x="60" y="194" width="214" height="47" rx="9" fill="#0C1424" stroke="#2A3A54"/>
+  <circle cx="77" cy="217" r="6" fill="#2B5B9B"/>
+  <path d="M74 217h6m-3-3v6" stroke="#B8D3FF" stroke-width="1.2" stroke-linecap="round"/>
+  <text x="92" y="214" fill="#E0E9F8" font-family="Inter,Segoe UI,sans-serif" font-size="11" font-weight="600">UI components</text>
+  <text x="92" y="229" fill="#8292AC" font-family="Inter,Segoe UI,sans-serif" font-size="9">Pages · Monaco editor · dialogs</text>
+  <rect x="60" y="251" width="214" height="55" rx="9" fill="#0C1424" stroke="#2A3A54"/>
+  <circle cx="77" cy="274" r="6" fill="#493D83"/>
+  <path d="M74 272h6m-6 4h6m-3-7v10" stroke="#D3C4FF" stroke-width="1.1" stroke-linecap="round"/>
+  <text x="92" y="272" fill="#E0E9F8" font-family="Inter,Segoe UI,sans-serif" font-size="11" font-weight="600">Zustand stores</text>
+  <text x="92" y="287" fill="#8292AC" font-family="Inter,Segoe UI,sans-serif" font-size="9">Workspace · folders · settings · clips</text>
+
+  <rect x="42" y="374" width="250" height="89" rx="13" fill="#0E1D2A" stroke="#2E6159"/>
+  <rect x="59" y="391" width="31" height="31" rx="8" fill="#173D3B"/>
+  <path d="M66 401h17v12H66zM70 397h9" stroke="#78D9BC" stroke-width="1.4" stroke-linejoin="round"/>
+  <text x="101" y="402" fill="#D2E8E3" font-family="Inter,Segoe UI,sans-serif" font-size="11" font-weight="700">Renderer local storage</text>
+  <text x="101" y="418" fill="#8AAFA7" font-family="Inter,Segoe UI,sans-serif" font-size="9">Zustand persist middleware</text>
+  <text x="60" y="447" fill="#77998F" font-family="Inter,Segoe UI,sans-serif" font-size="9">App state remains on this device.</text>
+
+  <rect x="366" y="174" width="222" height="139" rx="15" fill="#111C2E" stroke="#48618A" filter="url(#shadow)"/>
+  <rect x="384" y="192" width="36" height="36" rx="10" fill="#243D66"/>
+  <path d="M393 202h18v15h-18zM397 198h10" stroke="#A8C6FF" stroke-width="1.5" stroke-linejoin="round"/>
+  <text x="432" y="205" fill="#E7EFFD" font-family="Inter,Segoe UI,sans-serif" font-size="12" font-weight="700">Preload bridge</text>
+  <text x="432" y="222" fill="#8C9CB7" font-family="Inter,Segoe UI,sans-serif" font-size="9">contextBridge</text>
+  <path d="M386 243h182" stroke="#2B3D59"/>
+  <text x="386" y="263" fill="#B7C7DE" font-family="Inter,Segoe UI,sans-serif" font-size="10">Exposes selected APIs only</text>
+  <text x="386" y="281" fill="#8292AC" font-family="Inter,Segoe UI,sans-serif" font-size="9">Context isolation · sandbox</text>
+  <text x="386" y="298" fill="#8292AC" font-family="Inter,Segoe UI,sans-serif" font-size="9">No renderer Node.js access</text>
+
+  <rect x="650" y="112" width="268" height="218" rx="15" fill="#101A2D" stroke="#3B5578" filter="url(#shadow)"/>
+  <rect x="650" y="112" width="268" height="43" rx="15" fill="#172744"/>
+  <path d="M650 140v15h268v-15" fill="#172744"/>
+  <rect x="667" y="124" width="19" height="19" rx="5" fill="#293A58"/>
+  <path d="M672 130h9v8h-9zM674 127h5" stroke="#B8C6DE" stroke-width="1.2" stroke-linejoin="round"/>
+  <text x="696" y="138" fill="#DCE8FA" font-family="Inter,Segoe UI,sans-serif" font-size="13" font-weight="700">Electron main process</text>
+  <text x="670" y="180" fill="#9EAECA" font-family="Inter,Segoe UI,sans-serif" font-size="10" font-weight="700" letter-spacing=".7">NODE.JS · ELECTRON</text>
+  <rect x="668" y="194" width="232" height="47" rx="9" fill="#0C1424" stroke="#2A3A54"/>
+  <circle cx="685" cy="217" r="6" fill="#26517C"/>
+  <path d="M682 217h6m-3-3v6" stroke="#A6D6F1" stroke-width="1.2" stroke-linecap="round"/>
+  <text x="700" y="214" fill="#E0E9F8" font-family="Inter,Segoe UI,sans-serif" font-size="11" font-weight="600">Window, tray &amp; shortcuts</text>
+  <text x="700" y="229" fill="#8292AC" font-family="Inter,Segoe UI,sans-serif" font-size="9">App lifecycle and native actions</text>
+  <rect x="668" y="251" width="232" height="55" rx="9" fill="#0C1424" stroke="#2A3A54"/>
+  <circle cx="685" cy="274" r="6" fill="#235C51"/>
+  <path d="M682 271h6v6h-6zM684 269v2m2-2v2" stroke="#A5E8D0" stroke-width="1.1"/>
+  <text x="700" y="272" fill="#E0E9F8" font-family="Inter,Segoe UI,sans-serif" font-size="11" font-weight="600">IPC handlers</text>
+  <text x="700" y="287" fill="#8292AC" font-family="Inter,Segoe UI,sans-serif" font-size="9">Settings · clipboard · folders · snippets</text>
+
+  <rect x="650" y="374" width="268" height="89" rx="13" fill="#0E1D2A" stroke="#2E6159"/>
+  <rect x="668" y="391" width="31" height="31" rx="8" fill="#173D3B"/>
+  <ellipse cx="683.5" cy="399" rx="8" ry="3" stroke="#78D9BC" stroke-width="1.3"/>
+  <path d="M675.5 399v13c0 1.7 3.6 3.1 8 3.1s8-1.4 8-3.1v-13m-16 6.5c0 1.7 3.6 3.1 8 3.1s8-1.4 8-3.1" stroke="#78D9BC" stroke-width="1.3"/>
+  <text x="710" y="402" fill="#D2E8E3" font-family="Inter,Segoe UI,sans-serif" font-size="11" font-weight="700">SQLite database</text>
+  <text x="710" y="418" fill="#8AAFA7" font-family="Inter,Segoe UI,sans-serif" font-size="9">clipvault.db · app data directory</text>
+  <text x="668" y="447" fill="#77998F" font-family="Inter,Segoe UI,sans-serif" font-size="9">Database and repositories stay local.</text>
+
+  <path d="M294 218h64" stroke="#75A9FF" stroke-width="2" marker-end="url(#arrow-blue)"/>
+  <rect x="297" y="190" width="61" height="19" rx="8" fill="#172642"/>
+  <text x="305" y="203" fill="#A9C7F8" font-family="Inter,Segoe UI,sans-serif" font-size="8" font-weight="600">electronApi</text>
+  <path d="M590 218h52" stroke="#75A9FF" stroke-width="2" marker-end="url(#arrow-blue)"/>
+  <rect x="589" y="190" width="58" height="19" rx="8" fill="#172642"/>
+  <text x="597" y="203" fill="#A9C7F8" font-family="Inter,Segoe UI,sans-serif" font-size="8" font-weight="600">IPC calls</text>
+  <path d="M167 333v34" stroke="#64D6AF" stroke-width="2" marker-end="url(#arrow-green)"/>
+  <rect x="119" y="337" width="96" height="18" rx="8" fill="#132B2B"/>
+  <text x="128" y="349" fill="#9DDEC9" font-family="Inter,Segoe UI,sans-serif" font-size="8" font-weight="600">persisted state</text>
+  <path d="M784 333v34" stroke="#64D6AF" stroke-width="2" marker-end="url(#arrow-green)"/>
+  <rect x="738" y="337" width="92" height="18" rx="8" fill="#132B2B"/>
+  <text x="746" y="349" fill="#9DDEC9" font-family="Inter,Segoe UI,sans-serif" font-size="8" font-weight="600">database access</text>
+
+  <text x="42" y="488" fill="#73839E" font-family="Inter,Segoe UI,sans-serif" font-size="9">High-level architecture • local persistence uses renderer storage and SQLite-backed main-process APIs.</text>
+</svg>
