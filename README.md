@@ -2,570 +2,204 @@
 
 # 📋 ClipVault
 
-### A Modern Offline Clipboard & Code Snippet Manager built with Electron, React, TypeScript, and SQLite
+### Your snippets and clipboard notes, organized on your desktop.
 
-Store, organize, search, and manage clipboard history and code snippets in a beautiful desktop application.
+ClipVault is an offline-first desktop app for saving, editing, organizing, and reusing code snippets and text. It is built with Electron, React, TypeScript, and SQLite.
 
----
-
-![Electron](https://img.shields.io/badge/Electron-38.x-47848F?style=for-the-badge&logo=electron&logoColor=white)
+[![GitHub stars](https://img.shields.io/github/stars/AdityaKarippadathUdai/ClipVault?style=for-the-badge&logo=github&label=Stars)](https://github.com/AdityaKarippadathUdai/ClipVault/stargazers)
+[![GitHub issues](https://img.shields.io/github/issues/AdityaKarippadathUdai/ClipVault?style=for-the-badge&logo=github&label=Issues)](https://github.com/AdityaKarippadathUdai/ClipVault/issues)
+[![License](https://img.shields.io/github/license/AdityaKarippadathUdai/ClipVault?style=for-the-badge&label=License)](LICENSE)
+![Electron](https://img.shields.io/badge/Electron-43-47848F?style=for-the-badge&logo=electron&logoColor=white)
 ![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-7-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Electron Builder](https://img.shields.io/badge/Electron_Builder-Latest-2E8B57?style=for-the-badge)
-![SQLite](https://img.shields.io/badge/SQLite-3-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![Zustand](https://img.shields.io/badge/Zustand-State_Management-764ABC?style=for-the-badge)
-![License](https://img.shields.io/badge/License-MIT-success?style=for-the-badge)
-![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20macOS-blue?style=for-the-badge)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.8-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-local-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+
+<br />
+
+<a href="https://github.com/AdityaKarippadathUdai/ClipVault">
+  <img src="assets/clipvault-live-demo.svg" alt="Animated illustration of ClipVault organizing and copying a code snippet" width="900" />
+</a>
+
+<sub>Animated product illustration — the preview is not a live connection to the app.</sub>
 
 </div>
 
 ---
 
-# 📖 Overview
+## What is ClipVault?
 
-ClipVault is a modern desktop clipboard manager designed for developers, students, system administrators, and power users.
+ClipVault brings reusable code and text into one desktop workspace. Save a snippet with its language, tags, and folder; find it later; edit it in Monaco; then copy or duplicate it when you need it again. A separate clipboard-history view helps you review and reuse captured text.
 
-Instead of losing copied text forever, ClipVault continuously stores clipboard history locally on your computer and allows you to organize snippets into folders, search instantly, tag them, pin favorites, and manage everything through an intuitive desktop interface.
+The app is designed to work locally. Snippets, folders, clipboard entries, and preferences are stored on your computer using SQLite and local app storage. ClipVault does not require an account or a hosted service.
 
-Unlike cloud clipboard tools, ClipVault is completely offline. Your data never leaves your machine.
+## Features
 
----
+### Snippet workspace
 
-# ✨ Features
+- Create, edit, duplicate, copy, and organize snippets.
+- Edit code in the Monaco Editor with language-aware highlighting.
+- Set a language, description, tags, and folder for each snippet.
+- Mark snippets as favorites or pinned, and restore items from Trash.
+- Browse Workspace, Favorites, Recent, Clipboard History, and Trash.
+- Switch between grid and list views and sort snippets by available fields.
 
-## 📋 Clipboard History
+### Folders and discovery
 
-- Automatic clipboard monitoring
-- Stores clipboard history locally
-- Unlimited history (configurable)
-- Text snippets
-- Multi-line clipboard support
-- Duplicate detection
-- Clipboard persistence
-- Clipboard preview
-- Clipboard statistics
+- Create root folders and nested subfolders.
+- Search snippets and narrow your workspace with folder, language, and tag filters.
+- Use the command palette to find snippets and perform quick actions.
+- Resize or collapse the navigation sidebar and editor panel.
 
----
+### Clipboard history
 
-## 💻 Code Snippets
+- Review text entries classified as code, text, links, or JSON.
+- Search and filter entries, copy them again, or remove individual entries.
+- Convert an entry into a saved snippet.
+- Clear clipboard history when you no longer need it.
 
-- Save reusable code snippets
-- Multiple programming languages
-- Syntax highlighting
-- Favorite snippets
-- Tags
-- Notes
-- Rich metadata
-- One-click copy
+### Preferences and backups
 
-Supported languages include:
+- Choose a theme and adjust editor font size, word wrapping, and the default language.
+- Export snippets and folders as a JSON backup and import snippets from a JSON backup.
+- Keep application data in the local app database; no cloud sync is configured.
 
-- JavaScript
-- TypeScript
-- Python
-- Java
-- C
-- C++
-- Go
-- Rust
-- SQL
-- HTML
-- CSS
-- Shell
-- Dockerfile
-- JSON
-- YAML
-- Markdown
+### Supported editor languages
 
----
+TypeScript, JavaScript, Python, Shell, SQL, Dockerfile, JSON, YAML, HTML, CSS, Java, C++, Go, Rust, and Markdown.
 
-## 📁 Folder Organization
+## Keyboard shortcuts
 
-Organize snippets into folders.
+| Shortcut | Action |
+| --- | --- |
+| `Ctrl+K` / `⌘K` | Open or close the command palette |
+| `Ctrl+Shift+V` / `⌘⇧V` | Show ClipVault |
 
-Example:
+The system shortcut is registered by Electron. Whether it is available can depend on whether another application or the desktop environment already uses the same combination.
 
-```
-Ubuntu
-├── Docker
-├── Git
-├── Networking
+## Get started
 
-React
-├── Hooks
-├── Components
+### Requirements
 
-Python
-├── FastAPI
-├── Django
-```
+- Node.js and npm
+- A supported desktop environment for Electron
 
-Supports:
-
-- Nested folders
-- Unlimited depth
-- Drag & drop organization
-- Folder rename
-- Folder deletion
-
----
-
-## ⭐ Favorites
-
-Mark frequently used snippets as favorites.
-
-Quick access without searching.
-
----
-
-## 🔍 Instant Search
-
-Powerful search supports:
-
-- Snippet title
-- Code
-- Tags
-- Folder
-- Language
-- Notes
-
-Search updates instantly.
-
----
-
-## 🏷 Tags
-
-Assign custom tags.
-
-Examples:
-
-```
-#docker
-#linux
-#ubuntu
-#react
-#typescript
-#git
-#python
-#networking
-```
-
----
-
-## 🎨 Beautiful UI
-
-Modern dark interface inspired by:
-
-- VS Code
-- GitHub
-- Notion
-- Obsidian
-
-Includes:
-
-- Glassmorphism
-- Rounded cards
-- Smooth animations
-- Responsive layouts
-- Modern typography
-
----
-
-## ⚡ Fast Performance
-
-- SQLite database
-- Zustand state management
-- Instant search
-- Local caching
-- Lazy loading
-
-Handles thousands of snippets smoothly.
-
----
-
-## 💾 Local Database
-
-Everything is stored locally.
-
-No cloud.
-
-No account.
-
-No server.
-
-No internet required.
-
----
-
-## 🔐 Privacy First
-
-ClipVault never uploads your clipboard.
-
-Everything stays on your computer.
-
-No telemetry.
-
-No analytics.
-
-No tracking.
-
----
-
-# 🖼 Screenshots
-
-Create a folder:
-
-```
-screenshots/
-```
-
-Recommended images:
-
-```
-screenshots/dashboard.png
-
-screenshots/editor.png
-
-screenshots/search.png
-
-screenshots/folders.png
-
-screenshots/settings.png
-```
-
-Example:
-
-```markdown
-## Dashboard
-
-![Dashboard](screenshots/dashboard.png)
-
-## Snippet Editor
-
-![Editor](screenshots/editor.png)
-
-## Search
-
-![Search](screenshots/search.png)
-```
-
----
-
-# 🏗 Architecture
-
-```
-Electron
-        │
-        ▼
-Main Process
-        │
-        ▼
-IPC
-        │
-        ▼
-Preload
-        │
-        ▼
-React Renderer
-        │
-        ▼
-Zustand Stores
-        │
-        ▼
-SQLite Database
-```
-
----
-
-# 📂 Project Structure
-
-```
-electron/
-│
-├── database/
-├── ipc/
-├── repositories/
-├── preload.ts
-├── main.ts
-
-src/
-│
-├── components/
-├── pages/
-├── layouts/
-├── store/
-├── hooks/
-├── utils/
-├── services/
-├── constants/
-├── types/
-
-assets/
-
-dist/
-
-dist-electron/
-```
-
----
-
-# 🛠 Tech Stack
-
-## Frontend
-
-- React 19
-- TypeScript
-- Vite
-
-## Desktop
-
-- Electron
-
-## Database
-
-- SQLite
-
-## State Management
-
-- Zustand
-
-## Styling
-
-- CSS
-- Modern UI Components
-
----
-
-# 🚀 Installation
-
-Clone repository
+### Install dependencies
 
 ```bash
 git clone https://github.com/AdityaKarippadathUdai/ClipVault.git
-
 cd ClipVault
-```
-
-Install dependencies
-
-```bash
 npm install
 ```
 
-Start development
+### Run the desktop app
+
+Build the renderer and Electron main process, then launch the app:
+
+```bash
+npm run build
+npm run electron
+```
+
+For renderer-only development, run Vite in one terminal:
 
 ```bash
 npm run dev
 ```
 
-Run Electron
+Then in another terminal, launch Electron:
 
 ```bash
 npm run electron
 ```
 
----
+When the Vite server is available on port `3000`, Electron loads it; otherwise, it loads the built renderer. `npm run dev` by itself starts the web development server, not the desktop shell.
 
-# 📦 Build
-
-Build application
+## Build and package
 
 ```bash
-npm run build
-```
-
-Package application
-
-```bash
-npm run dist
-```
-
----
-
-# 📦 Generated Packages
-
-Electron Builder creates
-
-Windows
-
-```
-.exe
-portable.exe
-```
-
-Linux
-
-```
-.AppImage
-
-.deb
-
-.rpm
-```
-
-macOS
-
-```
-.dmg
-
-.zip
-```
-
----
-
-# ⚙ Development
-
-Useful commands
-
-```bash
-npm run dev
-
-npm run electron
-
-npm run build
-
-npm run dist
-
+# Type-check the TypeScript project
 npm run lint
+
+# Build the web renderer and Electron main/preload bundles
+npm run build
+
+# Build and package the configured Linux x64 .deb
+npm run dist
 ```
 
----
+Additional packaging scripts are available:
 
-# 💾 Database
-
-Uses SQLite.
-
-Automatically:
-
-- Creates database
-- Creates tables
-- Runs migrations
-- Initializes repositories
-
-No manual setup required.
-
----
-
-# 🔒 Security
-
-- Context Isolation
-- IPC Bridge
-- Secure Preload
-- No Remote Module
-- Local Database
-- Offline Storage
-
----
-
-# 📈 Performance
-
-Optimized for
-
-- Thousands of snippets
-- Large clipboard history
-- Fast startup
-- Fast search
-
----
-
-# 🧪 Testing Checklist
-
-Verify:
-
-- Clipboard monitoring
-- Search
-- Folder creation
-- Snippet editing
-- Favorites
-- Tags
-- Database persistence
-- Theme switching
-- Window state
-- Copy functionality
-
----
-
-# 🛣 Roadmap
-
-## Version 1.1
-
-- Clipboard images
-- Better search
-- Import/export
-- Keyboard shortcuts
-
-## Version 1.2
-
-- Markdown preview
-- AI search
-- Duplicate finder
-
-## Version 2.0
-
-- Plugin system
-- GitHub Gists
-- Cloud sync
-- Workspace support
-
----
-
-# 🤝 Contributing
-
-Contributions are welcome.
-
-1. Fork repository
-
-2. Create branch
-
-```
-git checkout -b feature/new-feature
+```bash
+npm run build:linux
+npm run build:win
+npm run build:mac
 ```
 
-3. Commit
+These call Electron Builder for the named target; package on the target operating system where possible. The default `dist` script specifically packages a Linux x64 Debian installer. Artifacts are written to `release/`.
 
+## Data and privacy
+
+- Electron initializes a local SQLite database named `clipvault.db` in the app data directory; renderer state is also persisted locally.
+- The renderer and main process communicate through a preload bridge with context isolation enabled.
+- No remote account or cloud backend is part of the current application.
+- JSON backup files are created locally when you choose Export. Keep those files somewhere safe if they contain private code or text.
+
+Clipboard history is intended for text. Avoid copying passwords, access tokens, or other sensitive material into clipboard history.
+
+## Project layout
+
+```text
+ClipVault/
+├── electron/
+│   ├── database/       # SQLite initialization
+│   ├── ipc/            # Main-process handlers
+│   ├── repositories/   # Database access
+│   ├── main.ts         # Electron window and app lifecycle
+│   └── preload.ts      # Isolated renderer bridge
+├── src/
+│   ├── components/     # UI, editor, navigation, and settings
+│   ├── data/           # Initial sample data
+│   ├── pages/          # App views
+│   ├── services/       # Renderer-side services
+│   ├── store/          # Zustand state
+│   └── types/          # Shared application types
+├── assets/
+│   └── clipvault-live-demo.svg
+└── scripts/            # Build helpers
 ```
-git commit -m "Add new feature"
-```
 
-4. Push
+## Tech stack
 
-```
-git push origin feature/new-feature
-```
+| Area | Tools |
+| --- | --- |
+| Desktop runtime | Electron |
+| UI | React, TypeScript, Vite |
+| Code editor | Monaco Editor |
+| Local database | SQLite via `better-sqlite3` |
+| Renderer state | Zustand |
+| Packaging | Electron Builder |
 
-5. Open Pull Request
+## Contributing
 
----
+Bug reports and pull requests are welcome. For a substantial change, please open an issue first to discuss the intended behavior.
 
-# 📝 License
+1. Fork the repository and create a feature branch.
+2. Install dependencies with `npm install`.
+3. Make and test your change.
+4. Open a pull request with a concise description and screenshots for UI changes.
 
-Licensed under the MIT License.
+## License
 
-See LICENSE for details.
+ClipVault is distributed under the MIT License. See [LICENSE](LICENSE).
 
----
+## Author
 
-# 👨‍💻 Author
-
-**Aditya Karippadath Udai**
-
-GitHub:
-
-https://github.com/AdityaKarippadathUdai
-
----
-
-# ⭐ Support
-
-If you like this project, consider giving it a ⭐ on GitHub.
-
-It helps others discover the project and motivates future development.
-
----
+**Aditya Karippadath Udai** · [GitHub](https://github.com/AdityaKarippadathUdai)
 
 <div align="center">
 
-Made with ❤️ using Electron + React + TypeScript
+If ClipVault is useful to you, consider leaving a ⭐ on GitHub.
+
+Made with ❤️ using Electron, React, and TypeScript
 
 </div>
